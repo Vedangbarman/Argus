@@ -1,0 +1,10 @@
+duckdb 
+pandas
+numpy
+scikit-learn
+fastapi
+streamlit
+seaborn 
+ipykernel
+mlflow
+requests
